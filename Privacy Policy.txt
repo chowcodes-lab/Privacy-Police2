@@ -1,0 +1,19 @@
+Privacy Policy for yudha uploader
+Effective Date: December 13, 2026
+1. Introduction
+yudha uploader ("we," "our," or "us") respects your privacy and is committed to protecting your personal data. This Privacy Policy explains how our application accesses, uses, and safeguards information when you connect your YouTube account to upload videos.
+2. Information We Access
+When you authorize yudha uploader via Google OAuth, the application requests access to your Google/YouTube account using the youtube.upload scope. Specifically, we access:
+• Basic account identifiers needed to authenticate your YouTube channel.
+• Permissions to upload video files and set video metadata (such as titles, descriptions, tags, and privacy status) on your behalf.
+3. How We Use Your Information
+We use the accessed permissions strictly to execute video uploads initiated by you. We do not use your data for advertising, analytics, profiling, or any purpose unrelated to uploading your videos to YouTube.
+4. Data Storage and Sharing
+• No External Storage: Video files and OAuth access tokens are processed locally or transiently only for the duration of the upload task. We do not store your personal data or videos on external third-party servers.
+• No Third-Party Sharing: We do not sell, rent, trade, or transfer your personal data or Google user data to any third parties.
+5. Google API Services User Data Policy
+yudha uploader's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.
+6. Revoking Access
+You can revoke yudha uploader's access to your YouTube account at any time through your Google Account Security Settings.
+7. Contact Us
+If you have any questions about this Privacy Policy or how your data is handled, please contact us at: [Insert Your Email Address]
